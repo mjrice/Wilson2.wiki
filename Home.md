@@ -37,6 +37,22 @@ The instructions below are divided into 7 parts, which correspond to the order i
 
 ## X-Axis Assembly 
 
+2.1 	Test how easily the two smooth rods slide into the holes on each X end.  They should be snug but not so tight that you can't pull the rods back out with reasonable force.  If they are too tight, use a 8mm or 5/16” drill to smooth and enlarge the holes before proceeding.  This is important because the Z axis smooth rods (later) will need to be able to push/pull the X ends the correct distance apart from each other to prevent binding of the Z axis. 
+
+2.2 	Press two linear bearings into each X end from the bottom.  Press two more linear bearings into each side of the X carriage.  If they are too tight to press in by hand, gently but firmly press the bearings in with a vise or C-clamp.  Do not use a hammer to tap the bearings into place, as this will likely damage the bearings.
+
+2.3 	Snap the 624 bearing into the two piece bearing guide, then fasten to the X belt tensioner using a M4x20mm screw and locknut.  On the adjustment end of the tensioner, insert a M3 nut into the provided slot and thread in a M3x30mm screw until it is through the nut and a centimeter or so into the rectangular slot in the tensioner.  Install the tensioner into the X idler end with another M4x20mm screw and nut so that the bearing end sticks out the same side as the two rod guides (holes).  The end of the M3x30mm screw in the end of the tensioner should be touching the side of the M4x20mm screw that is holding the tensioner in place.  (Tension is adjusted later by turning the screw in which pulls the tensioner outward).
+
+2.4	Insert a leadscrew nut into each X end.  Insert through the side which faces toward the rods (the “down” side when the X axis is installed) and secure the nut with two M3x14mm screws and nuts (there are four holes, but only two screws are needed, it doesn't matter which two holes you use).
+
+2.5 	Insert a M3x30mm screw through the spring and then through the square slot on the back side of the X motor end.  Thread the screw through a M3 hex nut which should fit into the hexagonal recess built into the bottom side of the X motor end.
+
+2.6 	Attach the stepper motor to the X motor end using four M3x14mm screws. Secure the pulley on the shaft of the stepper motor.  The teeth of the pulley should line up with the slot through the center of the X motor end (this may require you to turn the pulley around).
+
+2.7 	Attach the endstop switch to the X motor end using two M2x16mm screws and M2 nuts.  The screws should go in from the switch side, then through the plastic (so that the ends of the screws do not stick out in front of the round holes on the X motor end).  Secure the wire for the endstop switch using a zip ties through the provided slots in the X motor end.    The third zip tie slot, which is on the side of the part where the motor attaches, should be used to secure both the endstop wires and the stepper motor wires, to provide strain relief.
+
+2.8 	Insert the two smooth rods into one X end, then slide the X carriage onto the two rods, followed by the other X end.  The “back” of the X ends is the flat side, and the X carriage should be installed so that the flat side is toward the front of the X axis, with the teeth of the belt guide on the back of the X carriage pointing up (see images below).  Set the X axis aside for now – you'll install the timing belt later after it is installed on the upright frame.
+
 ## Upright Frame Assembly 
 
 ## Frame Integration 
