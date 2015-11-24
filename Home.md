@@ -59,6 +59,18 @@ The instructions below are divided into 7 parts, which correspond to the order i
 
 ## Extruder Assembly 
 
+4.1 	Insert the 624 bearing into the idler piece and secure with a M4x20mm screw and nut.
+
+4.2 	Attach the stepper motor to the extruder body using three M3x30mm screws with washers.  The lower outside corner should go through the idler part and hold it in place.
+
+4.3 	Place the drive gear over the shaft of the stepper motor and tighten the set screw(s) so that the teeth of the drive gear are centered over the hole through the extruder body.
+
+4.4 	Insert an M3 hex nut into each slot on the top side of the extruder body.  For each M3x60mm screw, place a washer, then a spring, then another washer over the screw and then insert the screw into the oval slot on the idler and thread into one of the M3 hex nuts you installed in the extruder body.  Tighten the two screws so that the springs are tight (do not overtighten, you should be able to pull the idler back with your thumb by applyig a few pounds of force).  The idler bearing (624) should rest against the drive gear.
+
+4.5 	Attach the 40mm fan to the fan duct using four M3x14mm screws and hex nuts, keeping in mind which side of the fan is the “outlet” which goes toward the fan duct (this is usually the side of the fan with the manufacturer's label).  Attach the fan duct to the extruder body using a M3x30mm screw and locknut.
+
+4.6 	To attach the hot end, put two M3x30mm screws through the hot end clamp, then push the hot end into place on the extruder (there is a groove which it should “snap” into) and attach the clamp to the outside, through the extruder, and secure with M3 hex nuts.  Before tightening down the screws, rotate the hot end so that the heater and thermistor wires come off to the right side of the extruder (the same side as the motor wires will be).  You may have to gently bend the wires to get them all on the same side.  
+
 ## Electronics Assembly 
 
 ## Final Assembly 
